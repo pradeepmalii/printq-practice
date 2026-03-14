@@ -1,1 +1,1 @@
-console.log("payment v2 with razopay")
+console.log("payment integrated with razopay")
