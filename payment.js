@@ -1,1 +1,1 @@
-console.log("payment v3. UPI enabled")
+console.log("payment v3. razorpay premium")
